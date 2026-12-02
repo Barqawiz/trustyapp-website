@@ -143,8 +143,11 @@ p{margin:0}
 .why .copy p{color:var(--muted);font-size:18px;margin-top:16px}
 .why h2{font-size:clamp(28px,4vw,40px);margin-top:12px}
 .quote{background:linear-gradient(160deg,var(--navy2),var(--navy));color:#fff;border-radius:28px;padding:44px 40px}
-.quote p{font:500 clamp(26px,3.4vw,36px)/1.25 var(--serif);letter-spacing:-.01em}
-.quote .sig{font:500 14px/1.5 var(--sans);color:#B9C5E6;margin-top:22px;letter-spacing:0}
+.quote{margin:0;position:relative}
+.quote::before{content:"\201C";display:block;font:700 96px/1 var(--serif);color:#7C9DFF;height:52px;margin-bottom:10px}
+.quote blockquote{margin:0}
+.quote p{font:500 italic clamp(26px,3.4vw,36px)/1.25 var(--serif);letter-spacing:-.01em}
+.quote .sig{font:500 14.5px/1.5 var(--sans);color:#B9C5E6;margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)}
 @media (max-width:860px){.why{grid-template-columns:1fr;gap:32px}.quote{padding:32px 26px}}
 
 /* Feature cards */
